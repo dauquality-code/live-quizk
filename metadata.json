@@ -1,0 +1,6 @@
+{
+  "name": "LensFloat — Ống Kính Đáp Án Nổi Android",
+  "description": "Ứng dụng tích hợp Google Ống kính trả văn bản và đáp án trực tiếp lên khung nổi trên màn hình Android, với biểu tượng nổi đơn sắc và khả năng tùy biến cỡ chữ, màu sắc, kích thước linh hoạt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
